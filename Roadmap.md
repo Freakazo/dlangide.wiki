@@ -1,13 +1,20 @@
 Welcome to the dlangide wiki!
 
-Roadmap for Search function:
+TODO for **Search Functionality**:
 
-1.Keymap ctrl+F to open search panel.
-2.Allow closing search panel?
-3.Click on line opens file.
-4.Option to search in specific places (Current project only, open files, current file etc.)
-5.Threaded search.
+* Keymap ctrl+F to open search panel, with search box focused.
+* Make search panel closable.
+* Click on line go's to file.
+* Select search scope (Current project only, open files, current file etc.)
+* Threaded search. We should possibly lock project items.
 
-To do for Code Completion:
-Code Completion to status bar.
+TODO for **Code Completion**:
+
+* Update status bar with Code completion status.
+* Dot completion (Auto call auto complete)
+* Continued typing whilst code completion results are displayed.
+* Show call tips.
+
+TODO for **IDE**
+* Split all D specific code from DSourceEdit.
 .....
