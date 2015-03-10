@@ -16,6 +16,6 @@ TODO for **Code Completion**:
 * Show call tips.
 
 TODO for **IDE**
-* Split all D specific code from DSourceEdit.
-* Allow opening arbitrary files.
+* Split all D specific code from DSourceEdit.✓
+* Allow opening arbitrary files.✓
 .....
