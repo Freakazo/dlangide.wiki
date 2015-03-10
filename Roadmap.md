@@ -2,7 +2,7 @@ Welcome to the dlangide wiki!
 
 TODO for **Search Functionality**:
 
-* Keymap ctrl+F to open search panel, with search box focused.
+* Keymap ctrl+F to open search panel✓, with search box focused.
 * Make search panel closable.
 * Click on line go's to file.
 * Select search scope (Current project only, open files, current file etc.)
