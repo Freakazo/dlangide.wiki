@@ -17,4 +17,5 @@ TODO for **Code Completion**:
 
 TODO for **IDE**
 * Split all D specific code from DSourceEdit.
+* Allow opening arbitrary files.
 .....
