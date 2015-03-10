@@ -4,8 +4,8 @@ TODO for **Search Functionality**:
 
 * Keymap ctrl+F to open search panel✓, with search box focused.
 * Make search panel closable.
-* Click on line go's to file.
-* Select search scope (Current project only, open files, current file etc.)
+* Click on line go's to file.✓
+* Select search scope (Current project only, open files, current file etc.)✓
 * Threaded search. We should possibly lock project items.
 
 TODO for **Code Completion**:
